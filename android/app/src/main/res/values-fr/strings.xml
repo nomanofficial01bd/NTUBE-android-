@@ -171,7 +171,7 @@
     <string name="ym_keep_shorts_subscript">Conserver les Shorts dans Abonnements</string>
     <string name="ym_keep_shorts_subscript_desc">Empêche la suppression des Shorts dans l\'onglet Abonnements.</string>
     <string name="ym_hide_search_history">Masquer l\'historique de recherche</string>
-    <string name="ym_hide_search_history_desc">Masque l\'historique de recherche et les suggestions lors de l\'utilisation de la barre de recherche.\\\nREMARQUE : Votre historique de recherche restera accessible sur vos autres appareils.</string>
+    <string name="ym_hide_search_history_desc">Masque l\'historique de recherche et les suggestions lors de l\'utilisation de la barre de recherche.\nREMARQUE : Votre historique de recherche restera accessible sur vos autres appareils.</string>
     <string name="ym_remove_channel_community_button">Supprimer le bouton Communauté</string>
     <string name="ym_remove_channel_community_button_desc">Supprime le bouton communauté sur les en-têtes de chaîne.</string>
     <string name="ym_remove_channel_sponsor_button">Supprimer le bouton Rejoindre</string>
@@ -426,7 +426,7 @@
     <string name="ym_learning_tab">Savoirs &amp; Cultures</string>
     <string name="ym_manage_tabs">Gérer les onglets</string>
     <string name="ym_manage_tabs_desc">Réordonner et activer/désactiver les onglets</string>
-    <string name="ym_tab_reorder_hint">Glissez pour réordonner. Activez/désactivez pour afficher/masquer.\\\nLes paramètres d\'onglets sont également accessibles en maintenant enfoncé le premier onglet de la barre.</string>
+    <string name="ym_tab_reorder_hint">Glissez pour réordonner. Activez/désactivez pour afficher/masquer.\nLes paramètres d\'onglets sont également accessibles en maintenant enfoncé le premier onglet de la barre.</string>
     <string name="ym_tab_limit">Limite d\'onglets</string>
     <string name="ym_tab_limit_desc">Seulement 6 onglets sont autorisés.</string>
     <string name="ym_zero_tab_desc">Au moins 1 onglet doit être activé.</string>
@@ -503,9 +503,9 @@
     <string name="ym_device_ui">Style d\'interface</string>
     <string name="ym_open_link">Ouvrir le lien</string>
     <string name="ym_floating_keyboard">Clavier flottant</string>
-    <string name="ym_floating_keyboard_desc">Force l\'activation du clavier flottant. Utile sur iPhone avec l\'usurpation d\'interface iPad.\\\nNote : Fonctionne UNIQUEMENT lorsque le style iPad est sélectionné.</string>
+    <string name="ym_floating_keyboard_desc">Force l\'activation du clavier flottant. Utile sur iPhone avec l\'usurpation d\'interface iPad.\nNote : Fonctionne UNIQUEMENT lorsque le style iPad est sélectionné.</string>
     <string name="ym_auto_open_link">Analyse automatique du presse-papiers</string>
-    <string name="ym_auto_open_link_desc">Analyse le presse-papiers pour détecter les liens liés à YouTube à chaque ouverture de l\'application.\\\nPour un fonctionnement optimal, allez dans Réglages iOS → YouTube → Autoriser le collage et sélectionnez \'Autoriser\'.</string>
+    <string name="ym_auto_open_link_desc">Analyse le presse-papiers pour détecter les liens liés à YouTube à chaque ouverture de l\'application.\nPour un fonctionnement optimal, allez dans Réglages iOS → YouTube → Autoriser le collage et sélectionnez \'Autoriser\'.</string>
     <string name="ym_sb_description">Passez automatiquement les segments sponsorisés grâce aux données partagées par la communauté.</string>
     <string name="ym_sb_enable">Activer SponsorBlock</string>
     <string name="ym_sb_enable_desc">Active l\'extension SponsorBlock pour passer les segments sponsorisés.</string>
@@ -551,7 +551,7 @@
     <string name="ym_sb_cat_filler">Remplissage / Hors-sujet</string>
     <string name="ym_sb_cat_filler_desc">Scènes de remplissage ou blagues qui ne sont pas essentielles à la vidéo.</string>
     <string name="ym_sb_skipped" formatted="false">Le segment %@ a été passé</string>
-    <string name="ym_sb_detected" formatted="false">Segment %@ détecté.\\\nVoulez-vous passer ce segment ?</string>
+    <string name="ym_sb_detected" formatted="false">Segment %@ détecté.\nVoulez-vous passer ce segment ?</string>
     <string name="ym_sb_skip_now">Passer</string>
     <string name="ym_sb_unskip">Revenir</string>
     <string name="ym_sb_jumped_to_highlight">Sauté au moment fort</string>

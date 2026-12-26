@@ -338,6 +338,7 @@ private fun SettingItemRow(
             SettingRowType.SLIDER -> {
                 val current = prefs.getFloat(key, item.defaultFloat)
                     .let { if (it <= 0f && item.min > 0f) item.defaultFloat else it }
+                    .coerceIn(item.min, item.max)
                 Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
                     Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                         Text(title, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Medium)

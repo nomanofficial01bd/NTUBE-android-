@@ -171,7 +171,7 @@
     <string name="ym_keep_shorts_subscript">แสดง Shorts ในหน้าการติดตาม</string>
     <string name="ym_keep_shorts_subscript_desc">ป้องกันไม่ให้วิดีโอ Shorts ถูกลบออกจากแท็บการติดตาม</string>
     <string name="ym_hide_search_history">ซ่อนประวัติการค้นหา</string>
-    <string name="ym_hide_search_history_desc">ซ่อนประวัติและคำแนะนำการค้นหา\\\nหมายเหตุ: ประวัติการค้นหายังสามารถเข้าถึงได้ในอุปกรณ์อื่น</string>
+    <string name="ym_hide_search_history_desc">ซ่อนประวัติและคำแนะนำการค้นหา\nหมายเหตุ: ประวัติการค้นหายังสามารถเข้าถึงได้ในอุปกรณ์อื่น</string>
     <string name="ym_remove_channel_community_button">ลบปุ่มชุมชน</string>
     <string name="ym_remove_channel_community_button_desc">ลบปุ่มชุมชนในแถบส่วนหัวของช่อง</string>
     <string name="ym_remove_channel_sponsor_button">ลบปุ่มสมัครสมาชิกช่อง</string>
@@ -426,7 +426,7 @@
     <string name="ym_learning_tab">การเรียนรู้</string>
     <string name="ym_manage_tabs">จัดการแท็บ</string>
     <string name="ym_manage_tabs_desc">จัดเรียงและเปิด/ปิดใช้งานแท็บ</string>
-    <string name="ym_tab_reorder_hint">ลากเพื่อจัดเรียงใหม่ เปิด/ปิดเพื่อแสดง/ซ่อน\\\nนอกจากนี้ การตั้งค่าแท็บยังสามารถเข้าถึงได้โดยการแตะแท็บแรกค้างไว้</string>
+    <string name="ym_tab_reorder_hint">ลากเพื่อจัดเรียงใหม่ เปิด/ปิดเพื่อแสดง/ซ่อน\nนอกจากนี้ การตั้งค่าแท็บยังสามารถเข้าถึงได้โดยการแตะแท็บแรกค้างไว้</string>
     <string name="ym_tab_limit">จำกัดแท็บ</string>
     <string name="ym_tab_limit_desc">สามารถมีแท็บได้สูงสุด 6 แท็บ</string>
     <string name="ym_zero_tab_desc">ต้องเปิดใช้งานอย่างน้อย 1 แท็บ</string>
@@ -503,9 +503,9 @@
     <string name="ym_device_ui">รูปแบบอุปกรณ์</string>
     <string name="ym_open_link">เปิดลิงก์</string>
     <string name="ym_floating_keyboard">แป้นพิมพ์แบบลอย</string>
-    <string name="ym_floating_keyboard_desc">บังคับเปิดใช้งานแป้นพิมพ์แบบลอย มีประโยชน์สำหรับ iPhone ที่ใช้การปลอมแปลงสไตล์ iPad\\\nหมายเหตุ: ทำงานเฉพาะเมื่อเลือกสไตล์ iPad เท่านั้น</string>
+    <string name="ym_floating_keyboard_desc">บังคับเปิดใช้งานแป้นพิมพ์แบบลอย มีประโยชน์สำหรับ iPhone ที่ใช้การปลอมแปลงสไตล์ iPad\nหมายเหตุ: ทำงานเฉพาะเมื่อเลือกสไตล์ iPad เท่านั้น</string>
     <string name="ym_auto_open_link">ตรวจจับคลิปบอร์ดอัตโนมัติ</string>
-    <string name="ym_auto_open_link_desc">ตรวจสอบคลิปบอร์ดหาลิงก์ที่เกี่ยวข้องกับ YouTube ทุกครั้งที่เปิดแอป\\\nเพื่อให้ทำงานได้อย่างถูกต้อง ให้ไปที่การตั้งค่า iOS → YouTube → วางจากแอปอื่น แล้วเลือก \'อนุญาต\'</string>
+    <string name="ym_auto_open_link_desc">ตรวจสอบคลิปบอร์ดหาลิงก์ที่เกี่ยวข้องกับ YouTube ทุกครั้งที่เปิดแอป\nเพื่อให้ทำงานได้อย่างถูกต้อง ให้ไปที่การตั้งค่า iOS → YouTube → วางจากแอปอื่น แล้วเลือก \'อนุญาต\'</string>
     <string name="ym_sb_description">ข้ามช่วงสปอนเซอร์โดยอัตโนมัติด้วยข้อมูลจากชุมชน</string>
     <string name="ym_sb_enable">เปิดใช้งาน SponsorBlock</string>
     <string name="ym_sb_enable_desc">เปิดส่วนขยาย SponsorBlock เพื่อข้ามส่วนที่เป็นโฆษณาหรือสปอนเซอร์</string>
@@ -551,7 +551,7 @@
     <string name="ym_sb_cat_filler">เนื้อหาน้ำ/ส่วนเติม</string>
     <string name="ym_sb_cat_filler_desc">เนื้อหาที่ออกนอกเรื่อง มุกตลก หรือส่วนเติมที่ไม่ได้เกี่ยวข้องกับหัวข้อหลัก</string>
     <string name="ym_sb_skipped" formatted="false">ข้ามช่วง %@ แล้ว</string>
-    <string name="ym_sb_detected" formatted="false">ตรวจพบช่วง %@\\\nคุณต้องการข้ามช่วงนี้หรือไม่?</string>
+    <string name="ym_sb_detected" formatted="false">ตรวจพบช่วง %@\nคุณต้องการข้ามช่วงนี้หรือไม่?</string>
     <string name="ym_sb_skip_now">ข้าม</string>
     <string name="ym_sb_unskip">ยกเลิกการข้าม</string>
     <string name="ym_sb_jumped_to_highlight">ข้ามไปยังไฮไลท์แล้ว</string>

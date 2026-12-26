@@ -171,7 +171,7 @@
     <string name="ym_keep_shorts_subscript">Сохранить Shorts в «Подписках»</string>
     <string name="ym_keep_shorts_subscript_desc">Не даёт удалять Shorts из вкладки «Подписки».</string>
     <string name="ym_hide_search_history">Скрыть историю поиска</string>
-    <string name="ym_hide_search_history_desc">Скрывает предыдущую историю поиска и подсказки при использовании строки поиска.\\\nПРИМЕЧАНИЕ: история поиска останется доступной в других клиентах YouTube.</string>
+    <string name="ym_hide_search_history_desc">Скрывает предыдущую историю поиска и подсказки при использовании строки поиска.\nПРИМЕЧАНИЕ: история поиска останется доступной в других клиентах YouTube.</string>
     <string name="ym_remove_channel_community_button">Удалить кнопку «Сообщество»</string>
     <string name="ym_remove_channel_community_button_desc">Удаляет кнопку сообщества в шапке канала.</string>
     <string name="ym_remove_channel_sponsor_button">Удалить кнопку «Спонсировать»</string>
@@ -426,7 +426,7 @@
     <string name="ym_learning_tab">Обучение</string>
     <string name="ym_manage_tabs">Управление вкладками</string>
     <string name="ym_manage_tabs_desc">Изменение порядка и видимости вкладок</string>
-    <string name="ym_tab_reorder_hint">Перетащите, чтобы изменить порядок. Переключите, чтобы показать/скрыть.\\\nНастройки вкладок также доступны долгим нажатием на первую вкладку в панели вкладок.</string>
+    <string name="ym_tab_reorder_hint">Перетащите, чтобы изменить порядок. Переключите, чтобы показать/скрыть.\nНастройки вкладок также доступны долгим нажатием на первую вкладку в панели вкладок.</string>
     <string name="ym_tab_limit">Лимит вкладок</string>
     <string name="ym_tab_limit_desc">Разрешено не более 6 вкладок.</string>
     <string name="ym_zero_tab_desc">Должна быть включена хотя бы одна вкладка.</string>
@@ -503,9 +503,9 @@
     <string name="ym_device_ui">Стиль интерфейса</string>
     <string name="ym_open_link">Открыть ссылку</string>
     <string name="ym_floating_keyboard">Плавающая клавиатура</string>
-    <string name="ym_floating_keyboard_desc">Принудительно включает плавающую клавиатуру. Полезно для iPhone с подменой стиля на iPad.\\\nПримечание: работает ТОЛЬКО при выборе стиля iPad.</string>
+    <string name="ym_floating_keyboard_desc">Принудительно включает плавающую клавиатуру. Полезно для iPhone с подменой стиля на iPad.\nПримечание: работает ТОЛЬКО при выборе стиля iPad.</string>
     <string name="ym_auto_open_link">Автопроверка буфера обмена</string>
-    <string name="ym_auto_open_link_desc">Проверяет буфер обмена на наличие ссылок YouTube при каждом открытии приложения.\\\nДля корректной работы зайдите в Настройки iOS → YouTube → «Вставка из других приложений» и выберите «Разрешить»</string>
+    <string name="ym_auto_open_link_desc">Проверяет буфер обмена на наличие ссылок YouTube при каждом открытии приложения.\nДля корректной работы зайдите в Настройки iOS → YouTube → «Вставка из других приложений» и выберите «Разрешить»</string>
     <string name="ym_sb_description">Автоматически пропускает спонсорские отрезки, используя данные, отправленные сообществом.</string>
     <string name="ym_sb_enable">Включить SponsorBlock</string>
     <string name="ym_sb_enable_desc">Активирует расширение SponsorBlock для пропуска спонсорских отрезков.</string>
@@ -551,7 +551,7 @@
     <string name="ym_sb_cat_filler">Вода / Отступления</string>
     <string name="ym_sb_cat_filler_desc">Сцены не по теме, шутки или моменты, не несущие смысловой нагрузки.</string>
     <string name="ym_sb_skipped" formatted="false">Отрезок %@ пропущен</string>
-    <string name="ym_sb_detected" formatted="false">Обнаружен отрезок %@.\\\nПропустить его?</string>
+    <string name="ym_sb_detected" formatted="false">Обнаружен отрезок %@.\nПропустить его?</string>
     <string name="ym_sb_skip_now">Пропустить</string>
     <string name="ym_sb_unskip">Отменить пропуск</string>
     <string name="ym_sb_jumped_to_highlight">Переход к главному моменту выполнен</string>

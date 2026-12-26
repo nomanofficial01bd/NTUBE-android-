@@ -123,6 +123,7 @@ fun SponsorBlockScreen(viewModel: MainViewModel) {
         items(SettingsSchema.SB_SLIDERS) { slider ->
             val current = prefs.getFloat(slider.key, slider.defaultValue)
                 .let { if (it <= 0f && slider.min > 0f) slider.defaultValue else it }
+                .coerceIn(slider.min, slider.max)
             Card(
                 colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
                 shape = RoundedCornerShape(14.dp)

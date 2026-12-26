@@ -21,10 +21,6 @@ android {
         }
     }
 
-    androidResources {
-        localeFilters += listOf("en", "fr", "it", "ko", "ru", "th", "tr", "vi", "zh-rCN")
-    }
-
     signingConfigs {
         val keystorePath = System.getenv("KEYSTORE_PATH")
         val keystorePassword = System.getenv("KEYSTORE_PASSWORD")

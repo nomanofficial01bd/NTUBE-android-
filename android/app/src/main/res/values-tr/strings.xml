@@ -171,7 +171,7 @@
     <string name="ym_keep_shorts_subscript">Aboneliklerde Shorts\'u koru</string>
     <string name="ym_keep_shorts_subscript_desc">Shorts\'un Abonelikler sekmesinden kaldırılmasını engeller.</string>
     <string name="ym_hide_search_history">Arama geçmişini gizle</string>
-    <string name="ym_hide_search_history_desc">Arama çubuğunu kullanırken önceki arama geçmişini ve önerileri gizler.\\\nNOT: Arama geçmişinize diğer YouTube istemcilerinizden erişilmeye devam edilebilir.</string>
+    <string name="ym_hide_search_history_desc">Arama çubuğunu kullanırken önceki arama geçmişini ve önerileri gizler.\nNOT: Arama geçmişinize diğer YouTube istemcilerinizden erişilmeye devam edilebilir.</string>
     <string name="ym_remove_channel_community_button">Topluluk butonunu kaldır</string>
     <string name="ym_remove_channel_community_button_desc">Kanal üst bilgilerindeki topluluk butonunu kaldırır.</string>
     <string name="ym_remove_channel_sponsor_button">Katıl butonunu kaldır</string>
@@ -426,7 +426,7 @@
     <string name="ym_learning_tab">Öğrenme</string>
     <string name="ym_manage_tabs">Sekmeleri yönet</string>
     <string name="ym_manage_tabs_desc">Sekmeleri yeniden sıralayın ve açıp kapatın</string>
-    <string name="ym_tab_reorder_hint">Yeniden sıralamak için sürükleyin. Göstermek/gizlemek için anahtarı kullanın.\\\nSekme ayarlarına sekme çubuğundaki ilk sekmeye uzun basarak da erişilebilir.</string>
+    <string name="ym_tab_reorder_hint">Yeniden sıralamak için sürükleyin. Göstermek/gizlemek için anahtarı kullanın.\nSekme ayarlarına sekme çubuğundaki ilk sekmeye uzun basarak da erişilebilir.</string>
     <string name="ym_tab_limit">Sekme sınırı</string>
     <string name="ym_tab_limit_desc">En fazla 6 sekmeye izin verilir.</string>
     <string name="ym_zero_tab_desc">En az 1 sekmenin etkin olması gerekir.</string>
@@ -503,9 +503,9 @@
     <string name="ym_device_ui">Arayüz stili</string>
     <string name="ym_open_link">Bağlantıyı aç</string>
     <string name="ym_floating_keyboard">Yüzen klavye</string>
-    <string name="ym_floating_keyboard_desc">Yüzen klavyeyi zorla etkinleştirir. iPad stili taklidi yapılan iPhone\'lar için kullanışlıdır.\\\nNot: YALNIZCA iPad stili seçildiğinde çalışır.</string>
+    <string name="ym_floating_keyboard_desc">Yüzen klavyeyi zorla etkinleştirir. iPad stili taklidi yapılan iPhone\'lar için kullanışlıdır.\nNot: YALNIZCA iPad stili seçildiğinde çalışır.</string>
     <string name="ym_auto_open_link">Panoyu otomatik kontrol et</string>
-    <string name="ym_auto_open_link_desc">Uygulama her açıldığında panoda YouTube ile ilgili bağlantı olup olmadığını kontrol eder.\\\nDüzgün çalışması için iOS Ayarları → YouTube → Diğer Uygulamalardan Yapıştır bölümüne gidip \'Izin Ver\'i seçin.</string>
+    <string name="ym_auto_open_link_desc">Uygulama her açıldığında panoda YouTube ile ilgili bağlantı olup olmadığını kontrol eder.\nDüzgün çalışması için iOS Ayarları → YouTube → Diğer Uygulamalardan Yapıştır bölümüne gidip \'Izin Ver\'i seçin.</string>
     <string name="ym_sb_description">Topluluk tarafından gönderilen verileri kullanarak sponsorlu bölümleri otomatik olarak atlayın.</string>
     <string name="ym_sb_enable">SponsorBlock\'u Etkinleştir</string>
     <string name="ym_sb_enable_desc">Sponsorlu bölümleri atlamak için SponsorBlock eklentisini etkinleştirin.</string>
@@ -551,7 +551,7 @@
     <string name="ym_sb_cat_filler">Boş / Konu Dışı</string>
     <string name="ym_sb_cat_filler_desc">Ana konuyla doğrudan ilgili olmayan ikincil içerikler, şakalar veya dolgu maddeleri.</string>
     <string name="ym_sb_skipped" formatted="false">%@ bölümü atlandı</string>
-    <string name="ym_sb_detected" formatted="false">%@ bölümü tespit edildi.\\\nBölümü atlamak ister misiniz?</string>
+    <string name="ym_sb_detected" formatted="false">%@ bölümü tespit edildi.\nBölümü atlamak ister misiniz?</string>
     <string name="ym_sb_skip_now">Atla</string>
     <string name="ym_sb_unskip">Geri al</string>
     <string name="ym_sb_jumped_to_highlight">Önemli ana atlandı</string>

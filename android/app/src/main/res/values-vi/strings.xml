@@ -171,7 +171,7 @@
     <string name="ym_keep_shorts_subscript">Giữ Shorts trong Kênh đăng ký</string>
     <string name="ym_keep_shorts_subscript_desc">Không xóa Shorts khỏi tab Kênh đăng ký.</string>
     <string name="ym_hide_search_history">Ẩn lịch sử tìm kiếm</string>
-    <string name="ym_hide_search_history_desc">Ẩn lịch sử tìm kiếm trước đó và gợi ý khi dùng thanh tìm kiếm.\\\nLƯU Ý: Lịch sử tìm kiếm vẫn có thể xem được trong các ứng dụng YouTube khác của bạn.</string>
+    <string name="ym_hide_search_history_desc">Ẩn lịch sử tìm kiếm trước đó và gợi ý khi dùng thanh tìm kiếm.\nLƯU Ý: Lịch sử tìm kiếm vẫn có thể xem được trong các ứng dụng YouTube khác của bạn.</string>
     <string name="ym_remove_channel_community_button">Xóa nút cộng đồng</string>
     <string name="ym_remove_channel_community_button_desc">Xóa nút bài đăng cộng đồng trên phần đầu trang kênh.</string>
     <string name="ym_remove_channel_sponsor_button">Xóa nút tham gia / tài trợ</string>
@@ -426,7 +426,7 @@
     <string name="ym_learning_tab">Học tập</string>
     <string name="ym_manage_tabs">Quản lý tab</string>
     <string name="ym_manage_tabs_desc">Sắp xếp lại và bật/tắt các tab</string>
-    <string name="ym_tab_reorder_hint">Kéo để sắp xếp lại. Bật/tắt để hiện/ẩn.\\\nCài đặt tab cũng có thể truy cập bằng cách nhấn giữ lâu tab đầu tiên trên thanh tab.</string>
+    <string name="ym_tab_reorder_hint">Kéo để sắp xếp lại. Bật/tắt để hiện/ẩn.\nCài đặt tab cũng có thể truy cập bằng cách nhấn giữ lâu tab đầu tiên trên thanh tab.</string>
     <string name="ym_tab_limit">Giới hạn số tab</string>
     <string name="ym_tab_limit_desc">Chỉ cho phép tối đa 6 tab.</string>
     <string name="ym_zero_tab_desc">Phải bật ít nhất 1 tab.</string>
@@ -503,9 +503,9 @@
     <string name="ym_device_ui">Kiểu giao diện</string>
     <string name="ym_open_link">Mở liên kết</string>
     <string name="ym_floating_keyboard">Bàn phím nổi</string>
-    <string name="ym_floating_keyboard_desc">Bật bắt buộc bàn phím nổi. Hữu ích cho iPhone giả lập kiểu giao diện iPad.\\\nLưu ý: chỉ hoạt động khi chọn kiểu iPad.</string>
+    <string name="ym_floating_keyboard_desc">Bật bắt buộc bàn phím nổi. Hữu ích cho iPhone giả lập kiểu giao diện iPad.\nLưu ý: chỉ hoạt động khi chọn kiểu iPad.</string>
     <string name="ym_auto_open_link">Tự kiểm tra bảng tạm</string>
-    <string name="ym_auto_open_link_desc">Kiểm tra bảng tạm tìm liên kết liên quan đến YouTube mỗi lần mở ứng dụng.\\\nĐể hoạt động đúng, vào Cài đặt iOS → YouTube → Dán từ ứng dụng khác và chọn \'Cho phép\'</string>
+    <string name="ym_auto_open_link_desc">Kiểm tra bảng tạm tìm liên kết liên quan đến YouTube mỗi lần mở ứng dụng.\nĐể hoạt động đúng, vào Cài đặt iOS → YouTube → Dán từ ứng dụng khác và chọn \'Cho phép\'</string>
     <string name="ym_sb_description">Tự động bỏ qua các đoạn tài trợ bằng dữ liệu do cộng đồng đóng góp.</string>
     <string name="ym_sb_enable">Bật SponsorBlock</string>
     <string name="ym_sb_enable_desc">Kích hoạt tiện ích mở rộng SponsorBlock để bỏ qua các đoạn tài trợ.</string>
@@ -551,7 +551,7 @@
     <string name="ym_sb_cat_filler">Nội dung đệm / Ngoài lề</string>
     <string name="ym_sb_cat_filler_desc">Các cảnh ngoài lề, trò đùa hoặc phần đệm không liên quan trực tiếp đến chủ đề chính của video.</string>
     <string name="ym_sb_skipped" formatted="false">Đã bỏ qua đoạn %@</string>
-    <string name="ym_sb_detected" formatted="false">Phát hiện đoạn %@.\\\nBạn có muốn bỏ qua đoạn này không?</string>
+    <string name="ym_sb_detected" formatted="false">Phát hiện đoạn %@.\nBạn có muốn bỏ qua đoạn này không?</string>
     <string name="ym_sb_skip_now">Bỏ qua</string>
     <string name="ym_sb_unskip">Hủy bỏ qua</string>
     <string name="ym_sb_jumped_to_highlight">Đã chuyển đến khoảnh khắc nổi bật</string>

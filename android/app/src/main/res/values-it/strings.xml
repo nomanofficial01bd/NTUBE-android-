@@ -171,7 +171,7 @@
     <string name="ym_keep_shorts_subscript">Mantieni Shorts in Iscrizioni</string>
     <string name="ym_keep_shorts_subscript_desc">Impedisce la rimozione degli Shorts dalla scheda Iscrizioni.</string>
     <string name="ym_hide_search_history">Nascondi cronologia ricerche</string>
-    <string name="ym_hide_search_history_desc">Nasconde la cronologia delle ricerche precedenti e i suggerimenti quando usi la barra di ricerca.\\\nNOTA: la cronologia delle ricerche resterà comunque accessibile negli altri client di YouTube.</string>
+    <string name="ym_hide_search_history_desc">Nasconde la cronologia delle ricerche precedenti e i suggerimenti quando usi la barra di ricerca.\nNOTA: la cronologia delle ricerche resterà comunque accessibile negli altri client di YouTube.</string>
     <string name="ym_remove_channel_community_button">Rimuovi pulsante Community</string>
     <string name="ym_remove_channel_community_button_desc">Rimuove il pulsante Community nell\'intestazione del canale.</string>
     <string name="ym_remove_channel_sponsor_button">Rimuovi pulsante Abbonati</string>
@@ -426,7 +426,7 @@
     <string name="ym_learning_tab">Apprendimento</string>
     <string name="ym_manage_tabs">Gestisci schede</string>
     <string name="ym_manage_tabs_desc">Riordina e attiva/disattiva le schede</string>
-    <string name="ym_tab_reorder_hint">Trascina per riordinare. Attiva/disattiva per mostrare/nascondere.\\\nLe impostazioni delle schede sono accessibili anche tenendo premuto a lungo la prima scheda nella barra delle schede.</string>
+    <string name="ym_tab_reorder_hint">Trascina per riordinare. Attiva/disattiva per mostrare/nascondere.\nLe impostazioni delle schede sono accessibili anche tenendo premuto a lungo la prima scheda nella barra delle schede.</string>
     <string name="ym_tab_limit">Limite di schede</string>
     <string name="ym_tab_limit_desc">Sono consentite al massimo 6 schede.</string>
     <string name="ym_zero_tab_desc">Deve essere attiva almeno 1 scheda.</string>
@@ -503,9 +503,9 @@
     <string name="ym_device_ui">Stile interfaccia</string>
     <string name="ym_open_link">Apri link</string>
     <string name="ym_floating_keyboard">Tastiera flottante</string>
-    <string name="ym_floating_keyboard_desc">Attiva forzatamente la tastiera flottante. Utile per gli iPhone con spoofing dello stile iPad.\\\nNota: funziona SOLO quando è selezionato lo stile iPad.</string>
+    <string name="ym_floating_keyboard_desc">Attiva forzatamente la tastiera flottante. Utile per gli iPhone con spoofing dello stile iPad.\nNota: funziona SOLO quando è selezionato lo stile iPad.</string>
     <string name="ym_auto_open_link">Controllo automatico degli appunti</string>
-    <string name="ym_auto_open_link_desc">Controlla negli appunti la presenza di link di YouTube ogni volta che l\'app viene aperta.\\\nPer un funzionamento corretto, vai in Impostazioni iOS → YouTube → Incolla da altre app e seleziona \'Consenti\'</string>
+    <string name="ym_auto_open_link_desc">Controlla negli appunti la presenza di link di YouTube ogni volta che l\'app viene aperta.\nPer un funzionamento corretto, vai in Impostazioni iOS → YouTube → Incolla da altre app e seleziona \'Consenti\'</string>
     <string name="ym_sb_description">Salta automaticamente i segmenti sponsorizzati utilizzando dati inviati dalla community.</string>
     <string name="ym_sb_enable">Attiva SponsorBlock</string>
     <string name="ym_sb_enable_desc">Attiva l\'estensione SponsorBlock per saltare i segmenti sponsorizzati.</string>
@@ -551,7 +551,7 @@
     <string name="ym_sb_cat_filler">Riempitivo / Fuori tema</string>
     <string name="ym_sb_cat_filler_desc">Scene tangenziali o battute non essenziali per il tema principale del video.</string>
     <string name="ym_sb_skipped" formatted="false">Il segmento %@ è stato saltato</string>
-    <string name="ym_sb_detected" formatted="false">Rilevato segmento %@.\\\nVuoi saltare il segmento?</string>
+    <string name="ym_sb_detected" formatted="false">Rilevato segmento %@.\nVuoi saltare il segmento?</string>
     <string name="ym_sb_skip_now">Salta</string>
     <string name="ym_sb_unskip">Annulla salto</string>
     <string name="ym_sb_jumped_to_highlight">Raggiunto il punto saliente</string>

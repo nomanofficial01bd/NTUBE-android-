@@ -171,7 +171,7 @@
     <string name="ym_keep_shorts_subscript">在订阅中保留 Shorts</string>
     <string name="ym_keep_shorts_subscript_desc">防止从订阅标签页中移除 Shorts。</string>
     <string name="ym_hide_search_history">隐藏搜索历史</string>
-    <string name="ym_hide_search_history_desc">使用搜索栏时隐藏之前的搜索历史和建议。\\\n注意：您的搜索历史在其他 YouTube 客户端中仍可访问。</string>
+    <string name="ym_hide_search_history_desc">使用搜索栏时隐藏之前的搜索历史和建议。\n注意：您的搜索历史在其他 YouTube 客户端中仍可访问。</string>
     <string name="ym_remove_channel_community_button">移除社区按钮</string>
     <string name="ym_remove_channel_community_button_desc">移除频道主页顶部的社区按钮。</string>
     <string name="ym_remove_channel_sponsor_button">移除加入会员/赞助按钮</string>
@@ -426,7 +426,7 @@
     <string name="ym_learning_tab">学习</string>
     <string name="ym_manage_tabs">管理标签</string>
     <string name="ym_manage_tabs_desc">重新排列和开关标签</string>
-    <string name="ym_tab_reorder_hint">拖拽以重新排列。开关以显示/隐藏。\\\n也可通过长按标签栏中的第一个标签来访问标签设置。</string>
+    <string name="ym_tab_reorder_hint">拖拽以重新排列。开关以显示/隐藏。\n也可通过长按标签栏中的第一个标签来访问标签设置。</string>
     <string name="ym_tab_limit">标签数量限制</string>
     <string name="ym_tab_limit_desc">最多仅允许 6 个标签。</string>
     <string name="ym_zero_tab_desc">至少需要启用 1 个标签。</string>
@@ -503,9 +503,9 @@
     <string name="ym_device_ui">界面风格</string>
     <string name="ym_open_link">打开链接</string>
     <string name="ym_floating_keyboard">浮动键盘</string>
-    <string name="ym_floating_keyboard_desc">强制启用浮动键盘。适用于伪装为 iPad 风格的 iPhone。\\\n注意：仅在选择了 iPad 风格时生效。</string>
+    <string name="ym_floating_keyboard_desc">强制启用浮动键盘。适用于伪装为 iPad 风格的 iPhone。\n注意：仅在选择了 iPad 风格时生效。</string>
     <string name="ym_auto_open_link">自动检查剪贴板</string>
-    <string name="ym_auto_open_link_desc">每次打开应用时检查剪贴板中是否有 YouTube 相关链接。\\\n为确保正常使用，请前往 iOS 设置 → YouTube → 从其他 App 粘贴，选择“允许”</string>
+    <string name="ym_auto_open_link_desc">每次打开应用时检查剪贴板中是否有 YouTube 相关链接。\n为确保正常使用，请前往 iOS 设置 → YouTube → 从其他 App 粘贴，选择“允许”</string>
     <string name="ym_sb_description">使用社区提交的数据自动跳过赞助片段。</string>
     <string name="ym_sb_enable">启用 SponsorBlock</string>
     <string name="ym_sb_enable_desc">激活 SponsorBlock 扩展以跳过赞助片段。</string>
@@ -551,7 +551,7 @@
     <string name="ym_sb_cat_filler">过渡/无意义填充</string>
     <string name="ym_sb_cat_filler_desc">与视频主题无关的闲聊、笑话或填充片段。</string>
     <string name="ym_sb_skipped" formatted="false">已跳过 %@ 片段</string>
-    <string name="ym_sb_detected" formatted="false">检测到 %@ 片段。\\\n是否跳过该片段？</string>
+    <string name="ym_sb_detected" formatted="false">检测到 %@ 片段。\n是否跳过该片段？</string>
     <string name="ym_sb_skip_now">跳过</string>
     <string name="ym_sb_unskip">取消跳过</string>
     <string name="ym_sb_jumped_to_highlight">已跳转至高光时刻</string>

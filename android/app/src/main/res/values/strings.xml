@@ -171,7 +171,7 @@
     <string name="ym_keep_shorts_subscript">Keep Shorts in Subscriptions</string>
     <string name="ym_keep_shorts_subscript_desc">Prevents removing Shorts from Subscriptions tab.</string>
     <string name="ym_hide_search_history">Hide search history</string>
-    <string name="ym_hide_search_history_desc">Hide previous search history and suggestions when using the search bar.\\\nNOTE: Your search history will still be accessible in your other YouTube clients.</string>
+    <string name="ym_hide_search_history_desc">Hide previous search history and suggestions when using the search bar.\nNOTE: Your search history will still be accessible in your other YouTube clients.</string>
     <string name="ym_remove_channel_community_button">Remove community button</string>
     <string name="ym_remove_channel_community_button_desc">Removes the community button on channel headers.</string>
     <string name="ym_remove_channel_sponsor_button">Remove sponsor button</string>
@@ -426,7 +426,7 @@
     <string name="ym_learning_tab">Learning</string>
     <string name="ym_manage_tabs">Manage tabs</string>
     <string name="ym_manage_tabs_desc">Reorder and toggle tabs</string>
-    <string name="ym_tab_reorder_hint">Drag to reorder. Toggle to show/hide.\\\nTab settings are also accessible by long-pressing the first tab in the tab bar.</string>
+    <string name="ym_tab_reorder_hint">Drag to reorder. Toggle to show/hide.\nTab settings are also accessible by long-pressing the first tab in the tab bar.</string>
     <string name="ym_tab_limit">Tab limit</string>
     <string name="ym_tab_limit_desc">Only 6 tabs are allowed.</string>
     <string name="ym_zero_tab_desc">At least 1 tab has to be enabled.</string>
@@ -503,9 +503,9 @@
     <string name="ym_device_ui">Interface style</string>
     <string name="ym_open_link">Open link</string>
     <string name="ym_floating_keyboard">Floating keyboard</string>
-    <string name="ym_floating_keyboard_desc">Force-enables the floating keyboard. Useful for iPhones with iPad style spoofing.\\\nNote: Works ONLY when iPad style is selected.</string>
+    <string name="ym_floating_keyboard_desc">Force-enables the floating keyboard. Useful for iPhones with iPad style spoofing.\nNote: Works ONLY when iPad style is selected.</string>
     <string name="ym_auto_open_link">Auto-check clipboard</string>
-    <string name="ym_auto_open_link_desc">Check clipboard for YouTube-related links each time the app is opened.\\\nFor proper functionality, go to iOS Settings → YouTube → Paste from other apps and select \'Allow\'</string>
+    <string name="ym_auto_open_link_desc">Check clipboard for YouTube-related links each time the app is opened.\nFor proper functionality, go to iOS Settings → YouTube → Paste from other apps and select \'Allow\'</string>
     <string name="ym_sb_description">Skip sponsored segments automatically using community-submitted data.</string>
     <string name="ym_sb_enable">Enable SponsorBlock</string>
     <string name="ym_sb_enable_desc">Activate the SponsorBlock extension to skip sponsored segments.</string>
@@ -551,7 +551,7 @@
     <string name="ym_sb_cat_filler">Filler</string>
     <string name="ym_sb_cat_filler_desc">Tangential content, jokes, or filler that is not directly related to the main topic.</string>
     <string name="ym_sb_skipped" formatted="false">%@ segment has been skipped</string>
-    <string name="ym_sb_detected" formatted="false">%@ segment detected.\\\nWould you like to skip the segment?</string>
+    <string name="ym_sb_detected" formatted="false">%@ segment detected.\nWould you like to skip the segment?</string>
     <string name="ym_sb_skip_now">Skip</string>
     <string name="ym_sb_unskip">Unskip</string>
     <string name="ym_sb_jumped_to_highlight">Jumped to highlight</string>
